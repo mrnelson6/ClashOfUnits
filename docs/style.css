@@ -100,6 +100,10 @@ a.tool-card:hover {
   width: fit-content;
   margin-bottom: 12px;
 }
+.tool-tag-draw {
+  background: rgba(245,158,11,0.15);
+  color: #fbbf24;
+}
 .tool-coming-soon .tool-tag {
   background: rgba(148,163,184,0.15);
   color: var(--text-muted);
