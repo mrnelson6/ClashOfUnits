@@ -119,7 +119,7 @@ const APPENDIX_ROW_MAP = [
   "Assisted Tackle (Team Def)","Solo Tackle (Team Def)","Tackle (Team Def)",
   "Safety (Team Def)","Forced Fumble (Team Def)","Blocked Kick","Forced Punt",
   "Pass Defended (Team Def)","2-pt Conversion Returns",
-  "Missed FG Return Yards (Team Def)","Blocked Kick Return Yards (Team Def)",
+  "Missed FG Return Yards (Team Def)","Blocked FG Return Yards (Team Def)",
   // Row 122: "Special Teams (D/ST)" header
   null,
   // Rows 123-128: Special Teams D/ST

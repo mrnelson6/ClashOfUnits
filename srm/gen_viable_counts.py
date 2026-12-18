@@ -106,7 +106,7 @@ td_cats = [
     "Solo Tackle (Team Def)", "Tackle (Team Def)", "Safety (Team Def)",
     "Forced Fumble (Team Def)", "Blocked Kick", "Forced Punt",
     "Pass Defended (Team Def)", "2-pt Conversion Returns",
-    "Missed FG Return Yards (Team Def)", "Blocked Kick Return Yards (Team Def)",
+    "Missed FG Return Yards (Team Def)", "Blocked FG Return Yards (Team Def)",
     "Special Teams TD (D/ST)", "Special Teams Forced Fumble (D/ST)",
     "Special Teams Fumble Recovery (D/ST)", "Special Teams Solo Tackle (D/ST)",
     "Punt Return Yards (D/ST)", "Kick Return Yards (D/ST)",

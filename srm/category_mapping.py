@@ -345,10 +345,12 @@ CATEGORIES = [
        "Extremely rare (~1 per season). Data confirmed available."),
 
     _c("Missed FG Return Yards (Team Def)", "Team Defense", 0.1, "per_yard", "pbp",
-       "Sum of return yards on missed FG attempts by the defensive team."),
+       "Sum of return yards on missed FG attempts by the defensive team. "
+       "Parsed from desc; PBP return_yards is always 0 on these plays."),
 
-    _c("Blocked Kick Return Yards (Team Def)", "Team Defense", 0.1, "per_yard", "pbp",
-       "Sum of return yards on blocked kicks by the defensive team."),
+    _c("Blocked FG Return Yards (Team Def)", "Team Defense", 0.1, "per_yard", "pbp",
+       "Sum of return yards on blocked FGs (not punts or PATs) by the "
+       "defensive team. Parsed from desc; PBP return_yards is always 0."),
 
     # ================================================================
     #  SPECIAL TEAMS - D/ST  (6 categories)

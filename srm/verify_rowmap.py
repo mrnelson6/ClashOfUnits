@@ -39,6 +39,11 @@ if len(entries) != len(csv_lines):
     print(f"\nLENGTH MISMATCH: map={len(entries)} csv={len(csv_lines)}")
     print(f"  Off by {abs(len(entries) - len(csv_lines))}")
 
+# Site names that intentionally differ from the Appendix A wording
+ALIASES = {
+    "Blocked FG Return Yards (Team Def)": "Blocked Kick Return Yards",
+}
+
 # Check each category row
 mismatches = 0
 for i, (cat, csv_line) in enumerate(zip(entries, csv_lines)):
@@ -46,7 +51,7 @@ for i, (cat, csv_line) in enumerate(zip(entries, csv_lines)):
     row = i + 1
     if cat is not None:
         # Fuzzy match: first 10 chars of category should appear in CSV name
-        cat_prefix = cat.split(" (")[0][:15].lower()
+        cat_prefix = ALIASES.get(cat, cat).split(" (")[0][:15].lower()
         csv_lower = csv_name.lower()
         if cat_prefix not in csv_lower and csv_lower[:15] not in cat_prefix:
             print(f"  Row {row}: MISMATCH  map='{cat}'  csv='{csv_name}'")

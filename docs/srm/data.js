@@ -6,11 +6,11 @@ const SRM_DATA = {
     2024
   ],
   "numSeasons": 4,
-  "medianImpact": 282.5,
-  "meanImpact": 2595.1,
-  "maxImpact": 32837.2,
+  "medianImpact": 280,
+  "meanImpact": 2485.4,
+  "maxImpact": 32840.2,
   "minImpact": 0.8,
-  "impactSpread": 41046,
+  "impactSpread": 41050,
   "totalPlays": 198513,
   "sections": {
     "Passing": "#3b82f6",
@@ -31,8 +31,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 128856.8,
       "impact": 2577.136,
-      "normalizedAdj": 0.002192,
-      "factor": 0.0219,
+      "normalizedAdj": 0.002173,
+      "factor": 0.0217,
       "viablePool": 90
     },
     {
@@ -42,8 +42,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 788.8,
       "impact": 788.8,
-      "normalizedAdj": 0.358162,
-      "factor": 0.3582,
+      "normalizedAdj": 0.354992,
+      "factor": 0.355,
       "viablePool": 63
     },
     {
@@ -53,8 +53,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 6165,
       "impact": 6165,
-      "normalizedAdj": 0.045823,
-      "factor": 0.0458,
+      "normalizedAdj": 0.045418,
+      "factor": 0.0454,
       "viablePool": 85
     },
     {
@@ -64,8 +64,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 41.8,
       "impact": 41.8,
-      "normalizedAdj": 6.766467,
-      "factor": 6.7665,
+      "normalizedAdj": 6.706587,
+      "factor": 6.7066,
       "viablePool": 22
     },
     {
@@ -75,8 +75,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 418.8,
       "impact": 418.8,
-      "normalizedAdj": 0.674627,
-      "factor": 0.6746,
+      "normalizedAdj": 0.668657,
+      "factor": 0.6687,
       "viablePool": 58
     },
     {
@@ -86,8 +86,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 38,
       "impact": 38,
-      "normalizedAdj": 7.434211,
-      "factor": 7.4342,
+      "normalizedAdj": 7.368421,
+      "factor": 7.3684,
       "viablePool": 58
     },
     {
@@ -97,8 +97,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 11790.8,
       "impact": 11790.8,
-      "normalizedAdj": 0.023959,
-      "factor": 0.024,
+      "normalizedAdj": 0.023747,
+      "factor": 0.0237,
       "viablePool": 90
     },
     {
@@ -108,8 +108,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 6436,
       "impact": 6436,
-      "normalizedAdj": 0.043894,
-      "factor": 0.0439,
+      "normalizedAdj": 0.043505,
+      "factor": 0.0435,
       "viablePool": 103
     },
     {
@@ -119,8 +119,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 18226.8,
       "impact": 18226.8,
-      "normalizedAdj": 0.015499,
-      "factor": 0.0155,
+      "normalizedAdj": 0.015362,
+      "factor": 0.0154,
       "viablePool": 103
     },
     {
@@ -130,8 +130,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1316.2,
       "impact": 1316.2,
-      "normalizedAdj": 0.214625,
-      "factor": 0.2146,
+      "normalizedAdj": 0.212726,
+      "factor": 0.2127,
       "viablePool": 73
     },
     {
@@ -141,8 +141,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 263.5,
       "impact": 263.5,
-      "normalizedAdj": 1.072106,
-      "factor": 1.0721,
+      "normalizedAdj": 1.062619,
+      "factor": 1.0626,
       "viablePool": 90
     },
     {
@@ -152,8 +152,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 97.8,
       "impact": 97.8,
-      "normalizedAdj": 2.890026,
-      "factor": 2.89,
+      "normalizedAdj": 2.86445,
+      "factor": 2.8645,
       "viablePool": 90
     },
     {
@@ -163,8 +163,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 60.8,
       "impact": 60.8,
-      "normalizedAdj": 4.650206,
-      "factor": 4.6502,
+      "normalizedAdj": 4.609053,
+      "factor": 4.6091,
       "viablePool": 90
     },
     {
@@ -174,8 +174,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 63760,
       "impact": 6376,
-      "normalizedAdj": 0.004431,
-      "factor": 0.0443,
+      "normalizedAdj": 0.004391,
+      "factor": 0.0439,
       "viablePool": 310
     },
     {
@@ -185,8 +185,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 493.2,
       "impact": 493.2,
-      "normalizedAdj": 0.572732,
-      "factor": 0.5727,
+      "normalizedAdj": 0.567663,
+      "factor": 0.5677,
       "viablePool": 134
     },
     {
@@ -196,8 +196,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 3625,
       "impact": 3625,
-      "normalizedAdj": 0.077931,
-      "factor": 0.0779,
+      "normalizedAdj": 0.077241,
+      "factor": 0.0772,
       "viablePool": 262
     },
     {
@@ -207,8 +207,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 22.2,
       "impact": 22.2,
-      "normalizedAdj": 12.696629,
-      "factor": 12.6966,
+      "normalizedAdj": 12.58427,
+      "factor": 12.5843,
       "viablePool": 14
     },
     {
@@ -218,8 +218,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 14639,
       "impact": 14639,
-      "normalizedAdj": 0.019298,
-      "factor": 0.0193,
+      "normalizedAdj": 0.019127,
+      "factor": 0.0191,
       "viablePool": 333
     },
     {
@@ -229,8 +229,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 62.2,
       "impact": 62.2,
-      "normalizedAdj": 4.538153,
-      "factor": 4.5382,
+      "normalizedAdj": 4.497992,
+      "factor": 4.498,
       "viablePool": 333
     },
     {
@@ -240,8 +240,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 26.8,
       "impact": 26.8,
-      "normalizedAdj": 10.560748,
-      "factor": 10.5607,
+      "normalizedAdj": 10.46729,
+      "factor": 10.4673,
       "viablePool": 333
     },
     {
@@ -251,8 +251,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 17.5,
       "impact": 17.5,
-      "normalizedAdj": 16.142857,
-      "factor": 16.1429,
+      "normalizedAdj": 16,
+      "factor": 16,
       "viablePool": 333
     },
     {
@@ -262,8 +262,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 11790.8,
       "impact": 11790.8,
-      "normalizedAdj": 0.023959,
-      "factor": 0.024,
+      "normalizedAdj": 0.023747,
+      "factor": 0.0237,
       "viablePool": 470
     },
     {
@@ -273,8 +273,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 128836.5,
       "impact": 12883.7,
-      "normalizedAdj": 0.002193,
-      "factor": 0.0219,
+      "normalizedAdj": 0.002173,
+      "factor": 0.0217,
       "viablePool": 461
     },
     {
@@ -284,8 +284,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 787.8,
       "impact": 787.8,
-      "normalizedAdj": 0.358616,
-      "factor": 0.3586,
+      "normalizedAdj": 0.355443,
+      "factor": 0.3554,
       "viablePool": 256
     },
     {
@@ -295,8 +295,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 6163.8,
       "impact": 6163.8,
-      "normalizedAdj": 0.045832,
-      "factor": 0.0458,
+      "normalizedAdj": 0.045427,
+      "factor": 0.0454,
       "viablePool": 427
     },
     {
@@ -306,8 +306,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 41.8,
       "impact": 41.8,
-      "normalizedAdj": 6.766467,
-      "factor": 6.7665,
+      "normalizedAdj": 6.706587,
+      "factor": 6.7066,
       "viablePool": 30
     },
     {
@@ -317,8 +317,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 2224.8,
       "impact": 2224.8,
-      "normalizedAdj": 0.126981,
-      "factor": 0.127,
+      "normalizedAdj": 0.125857,
+      "factor": 0.1259,
       "viablePool": 470
     },
     {
@@ -328,8 +328,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 4127.5,
       "impact": 4127.5,
-      "normalizedAdj": 0.068443,
-      "factor": 0.0684,
+      "normalizedAdj": 0.067838,
+      "factor": 0.0678,
       "viablePool": 470
     },
     {
@@ -339,8 +339,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 3475.2,
       "impact": 3475.2,
-      "normalizedAdj": 0.081289,
-      "factor": 0.0813,
+      "normalizedAdj": 0.08057,
+      "factor": 0.0806,
       "viablePool": 470
     },
     {
@@ -350,8 +350,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1018.2,
       "impact": 1018.2,
-      "normalizedAdj": 0.277437,
-      "factor": 0.2774,
+      "normalizedAdj": 0.274982,
+      "factor": 0.275,
       "viablePool": 470
     },
     {
@@ -361,8 +361,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 331,
       "impact": 331,
-      "normalizedAdj": 0.853474,
-      "factor": 0.8535,
+      "normalizedAdj": 0.845921,
+      "factor": 0.8459,
       "viablePool": 470
     },
     {
@@ -372,8 +372,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 146.2,
       "impact": 146.2,
-      "normalizedAdj": 1.931624,
-      "factor": 1.9316,
+      "normalizedAdj": 1.91453,
+      "factor": 1.9145,
       "viablePool": 470
     },
     {
@@ -383,8 +383,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 117.2,
       "impact": 117.2,
-      "normalizedAdj": 2.409382,
-      "factor": 2.4094,
+      "normalizedAdj": 2.38806,
+      "factor": 2.3881,
       "viablePool": 470
     },
     {
@@ -394,8 +394,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 2461,
       "impact": 2461,
-      "normalizedAdj": 0.114791,
-      "factor": 0.1148,
+      "normalizedAdj": 0.113775,
+      "factor": 0.1138,
       "viablePool": 120
     },
     {
@@ -405,8 +405,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 6589.5,
       "impact": 6589.5,
-      "normalizedAdj": 0.042871,
-      "factor": 0.0429,
+      "normalizedAdj": 0.042492,
+      "factor": 0.0425,
       "viablePool": 213
     },
     {
@@ -416,8 +416,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 2639.8,
       "impact": 2639.8,
-      "normalizedAdj": 0.107018,
-      "factor": 0.107,
+      "normalizedAdj": 0.106071,
+      "factor": 0.1061,
       "viablePool": 114
     },
     {
@@ -427,8 +427,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 906.2,
       "impact": 906.2,
-      "normalizedAdj": 0.311724,
-      "factor": 0.3117,
+      "normalizedAdj": 0.308966,
+      "factor": 0.309,
       "viablePool": 62
     },
     {
@@ -438,8 +438,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 2,
       "impact": 2,
-      "normalizedAdj": 141.25,
-      "factor": 141.25,
+      "normalizedAdj": 140,
+      "factor": 140,
       "viablePool": 62
     },
     {
@@ -449,8 +449,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 234.2,
       "impact": 234.2,
-      "normalizedAdj": 1.205977,
-      "factor": 1.206,
+      "normalizedAdj": 1.195304,
+      "factor": 1.1953,
       "viablePool": 62
     },
     {
@@ -460,8 +460,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 280,
       "impact": 280,
-      "normalizedAdj": 1.008929,
-      "factor": 1.0089,
+      "normalizedAdj": 1,
+      "factor": 1,
       "viablePool": 62
     },
     {
@@ -471,8 +471,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 233.2,
       "impact": 233.2,
-      "normalizedAdj": 1.211147,
-      "factor": 1.2111,
+      "normalizedAdj": 1.200429,
+      "factor": 1.2004,
       "viablePool": 62
     },
     {
@@ -482,8 +482,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 156.8,
       "impact": 156.8,
-      "normalizedAdj": 1.802233,
-      "factor": 1.8022,
+      "normalizedAdj": 1.786284,
+      "factor": 1.7863,
       "viablePool": 62
     },
     {
@@ -493,8 +493,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 34264.8,
       "impact": 3426.5,
-      "normalizedAdj": 0.008245,
-      "factor": 0.0824,
+      "normalizedAdj": 0.008172,
+      "factor": 0.0817,
       "viablePool": 62
     },
     {
@@ -504,8 +504,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 8272.5,
       "impact": 827.2,
-      "normalizedAdj": 0.034149,
-      "factor": 0.3415,
+      "normalizedAdj": 0.033847,
+      "factor": 0.3385,
       "viablePool": 62
     },
     {
@@ -515,8 +515,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1151.8,
       "impact": 1151.8,
-      "normalizedAdj": 0.245279,
-      "factor": 0.2453,
+      "normalizedAdj": 0.243108,
+      "factor": 0.2431,
       "viablePool": 62
     },
     {
@@ -526,8 +526,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 159.8,
       "impact": 159.8,
-      "normalizedAdj": 1.768388,
-      "factor": 1.7684,
+      "normalizedAdj": 1.752739,
+      "factor": 1.7527,
       "viablePool": 62
     },
     {
@@ -548,8 +548,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 4.8,
       "impact": 4.8,
-      "normalizedAdj": 59.473684,
-      "factor": 59.4737,
+      "normalizedAdj": 58.947368,
+      "factor": 58.9474,
       "viablePool": 62
     },
     {
@@ -559,8 +559,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 19.5,
       "impact": 19.5,
-      "normalizedAdj": 14.487179,
-      "factor": 14.4872,
+      "normalizedAdj": 14.358974,
+      "factor": 14.359,
       "viablePool": 62
     },
     {
@@ -570,8 +570,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 63.5,
       "impact": 63.5,
-      "normalizedAdj": 4.448819,
-      "factor": 4.4488,
+      "normalizedAdj": 4.409449,
+      "factor": 4.4094,
       "viablePool": 62
     },
     {
@@ -581,8 +581,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 72,
       "impact": 72,
-      "normalizedAdj": 3.923611,
-      "factor": 3.9236,
+      "normalizedAdj": 3.888889,
+      "factor": 3.8889,
       "viablePool": 62
     },
     {
@@ -592,8 +592,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 61.8,
       "impact": 61.8,
-      "normalizedAdj": 4.574899,
-      "factor": 4.5749,
+      "normalizedAdj": 4.534413,
+      "factor": 4.5344,
       "viablePool": 62
     },
     {
@@ -603,8 +603,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 55,
       "impact": 55,
-      "normalizedAdj": 5.136364,
-      "factor": 5.1364,
+      "normalizedAdj": 5.090909,
+      "factor": 5.0909,
       "viablePool": 32
     },
     {
@@ -614,8 +614,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 5.5,
       "impact": 5.5,
-      "normalizedAdj": 51.363636,
-      "factor": 51.3636,
+      "normalizedAdj": 50.909091,
+      "factor": 50.9091,
       "viablePool": 32
     },
     {
@@ -625,8 +625,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 20.5,
       "impact": 20.5,
-      "normalizedAdj": 13.780488,
-      "factor": 13.7805,
+      "normalizedAdj": 13.658537,
+      "factor": 13.6585,
       "viablePool": 32
     },
     {
@@ -636,8 +636,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 77.2,
       "impact": 77.2,
-      "normalizedAdj": 3.656958,
-      "factor": 3.657,
+      "normalizedAdj": 3.624595,
+      "factor": 3.6246,
       "viablePool": 32
     },
     {
@@ -647,8 +647,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 146.8,
       "impact": 146.8,
-      "normalizedAdj": 1.925043,
-      "factor": 1.925,
+      "normalizedAdj": 1.908007,
+      "factor": 1.908,
       "viablePool": 32
     },
     {
@@ -658,8 +658,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 136.2,
       "impact": 136.2,
-      "normalizedAdj": 2.073394,
-      "factor": 2.0734,
+      "normalizedAdj": 2.055046,
+      "factor": 2.055,
       "viablePool": 32
     },
     {
@@ -669,8 +669,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 100,
       "impact": 100,
-      "normalizedAdj": 2.825,
-      "factor": 2.825,
+      "normalizedAdj": 2.8,
+      "factor": 2.8,
       "viablePool": 32
     },
     {
@@ -680,8 +680,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 57.2,
       "impact": 57.2,
-      "normalizedAdj": 4.934498,
-      "factor": 4.9345,
+      "normalizedAdj": 4.89083,
+      "factor": 4.8908,
       "viablePool": 32
     },
     {
@@ -691,8 +691,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 12167,
       "impact": 12167,
-      "normalizedAdj": 0.023219,
-      "factor": 0.0232,
+      "normalizedAdj": 0.023013,
+      "factor": 0.023,
       "viablePool": 32
     },
     {
@@ -702,8 +702,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 1.2,
       "impact": 1.2,
-      "normalizedAdj": 226,
-      "factor": 226,
+      "normalizedAdj": 224,
+      "factor": 224,
       "viablePool": 32
     },
     {
@@ -713,8 +713,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 23.8,
       "impact": 23.8,
-      "normalizedAdj": 11.894737,
-      "factor": 11.8947,
+      "normalizedAdj": 11.789474,
+      "factor": 11.7895,
       "viablePool": 32
     },
     {
@@ -724,8 +724,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 147,
       "impact": 147,
-      "normalizedAdj": 1.921769,
-      "factor": 1.9218,
+      "normalizedAdj": 1.904762,
+      "factor": 1.9048,
       "viablePool": 32
     },
     {
@@ -735,8 +735,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 123,
       "impact": 123,
-      "normalizedAdj": 2.296748,
-      "factor": 2.2967,
+      "normalizedAdj": 2.276423,
+      "factor": 2.2764,
       "viablePool": 32
     },
     {
@@ -746,8 +746,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 122.8,
       "impact": 122.8,
-      "normalizedAdj": 2.301426,
-      "factor": 2.3014,
+      "normalizedAdj": 2.281059,
+      "factor": 2.2811,
       "viablePool": 32
     },
     {
@@ -757,8 +757,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 78,
       "impact": 78,
-      "normalizedAdj": 3.621795,
-      "factor": 3.6218,
+      "normalizedAdj": 3.589744,
+      "factor": 3.5897,
       "viablePool": 32
     },
     {
@@ -768,8 +768,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 33,
       "impact": 33,
-      "normalizedAdj": 8.560606,
-      "factor": 8.5606,
+      "normalizedAdj": 8.484848,
+      "factor": 8.4848,
       "viablePool": 32
     },
     {
@@ -779,8 +779,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 10.5,
       "impact": 10.5,
-      "normalizedAdj": 26.904762,
-      "factor": 26.9048,
+      "normalizedAdj": 26.666667,
+      "factor": 26.6667,
       "viablePool": 32
     },
     {
@@ -790,8 +790,8 @@ const SRM_DATA = {
       "granularity": "team_game",
       "freqPerSeason": 4.2,
       "impact": 4.2,
-      "normalizedAdj": 66.470588,
-      "factor": 66.4706,
+      "normalizedAdj": 65.882353,
+      "factor": 65.8824,
       "viablePool": 32
     },
     {
@@ -799,10 +799,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 0.1,
       "granularity": "per_yard",
-      "freqPerSeason": 184361,
-      "impact": 18436.1,
-      "normalizedAdj": 0.001532,
-      "factor": 0.0153,
+      "freqPerSeason": 184345.2,
+      "impact": 18434.5,
+      "normalizedAdj": 0.001519,
+      "factor": 0.0152,
       "viablePool": 32
     },
     {
@@ -812,8 +812,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1224.2,
       "impact": 1224.2,
-      "normalizedAdj": 0.230754,
-      "factor": 0.2308,
+      "normalizedAdj": 0.228711,
+      "factor": 0.2287,
       "viablePool": 32
     },
     {
@@ -823,8 +823,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 363.2,
       "impact": 363.2,
-      "normalizedAdj": 0.777701,
-      "factor": 0.7777,
+      "normalizedAdj": 0.770819,
+      "factor": 0.7708,
       "viablePool": 32
     },
     {
@@ -832,10 +832,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 2914.2,
-      "impact": 2914.2,
-      "normalizedAdj": 0.096937,
-      "factor": 0.0969,
+      "freqPerSeason": 2914.5,
+      "impact": 2914.5,
+      "normalizedAdj": 0.096071,
+      "factor": 0.0961,
       "viablePool": 32
     },
     {
@@ -845,8 +845,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1316.2,
       "impact": 1316.2,
-      "normalizedAdj": 0.214625,
-      "factor": 0.2146,
+      "normalizedAdj": 0.212726,
+      "factor": 0.2127,
       "viablePool": 32
     },
     {
@@ -856,8 +856,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 8826.5,
       "impact": 882.7,
-      "normalizedAdj": 0.032006,
-      "factor": 0.3201,
+      "normalizedAdj": 0.031723,
+      "factor": 0.3172,
       "viablePool": 32
     },
     {
@@ -867,8 +867,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 418.8,
       "impact": 418.8,
-      "normalizedAdj": 0.674627,
-      "factor": 0.6746,
+      "normalizedAdj": 0.668657,
+      "factor": 0.6687,
       "viablePool": 32
     },
     {
@@ -878,8 +878,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 5166.2,
       "impact": 516.6,
-      "normalizedAdj": 0.054682,
-      "factor": 0.5468,
+      "normalizedAdj": 0.054198,
+      "factor": 0.542,
       "viablePool": 32
     },
     {
@@ -889,8 +889,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 282.5,
       "impact": 282.5,
-      "normalizedAdj": 1,
-      "factor": 1,
+      "normalizedAdj": 0.99115,
+      "factor": 0.9912,
       "viablePool": 32
     },
     {
@@ -900,8 +900,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 1121.2,
       "impact": 112.1,
-      "normalizedAdj": 0.251951,
-      "factor": 2.5195,
+      "normalizedAdj": 0.249721,
+      "factor": 2.4972,
       "viablePool": 32
     },
     {
@@ -911,8 +911,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1228.8,
       "impact": 1228.8,
-      "normalizedAdj": 0.229908,
-      "factor": 0.2299,
+      "normalizedAdj": 0.227874,
+      "factor": 0.2279,
       "viablePool": 32
     },
     {
@@ -920,10 +920,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 13178.2,
-      "impact": 13178.2,
-      "normalizedAdj": 0.021437,
-      "factor": 0.0214,
+      "freqPerSeason": 13183,
+      "impact": 13183,
+      "normalizedAdj": 0.021239,
+      "factor": 0.0212,
       "viablePool": 32
     },
     {
@@ -931,10 +931,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 19659,
-      "impact": 19659,
-      "normalizedAdj": 0.01437,
-      "factor": 0.0144,
+      "freqPerSeason": 19657.2,
+      "impact": 19657.2,
+      "normalizedAdj": 0.014244,
+      "factor": 0.0142,
       "viablePool": 32
     },
     {
@@ -942,10 +942,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 32837.2,
-      "impact": 32837.2,
-      "normalizedAdj": 0.008603,
-      "factor": 0.0086,
+      "freqPerSeason": 32840.2,
+      "impact": 32840.2,
+      "normalizedAdj": 0.008526,
+      "factor": 0.0085,
       "viablePool": 32
     },
     {
@@ -955,8 +955,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 13.2,
       "impact": 13.2,
-      "normalizedAdj": 21.320755,
-      "factor": 21.3208,
+      "normalizedAdj": 21.132075,
+      "factor": 21.1321,
       "viablePool": 32
     },
     {
@@ -966,8 +966,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 427.2,
       "impact": 427.2,
-      "normalizedAdj": 0.661205,
-      "factor": 0.6612,
+      "normalizedAdj": 0.655354,
+      "factor": 0.6554,
       "viablePool": 32
     },
     {
@@ -977,8 +977,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 37.8,
       "impact": 37.8,
-      "normalizedAdj": 7.483444,
-      "factor": 7.4834,
+      "normalizedAdj": 7.417219,
+      "factor": 7.4172,
       "viablePool": 32
     },
     {
@@ -988,8 +988,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 2146.8,
       "impact": 2146.8,
-      "normalizedAdj": 0.131594,
-      "factor": 0.1316,
+      "normalizedAdj": 0.13043,
+      "factor": 0.1304,
       "viablePool": 32
     },
     {
@@ -997,10 +997,10 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 2226.8,
-      "impact": 2226.8,
-      "normalizedAdj": 0.126867,
-      "factor": 0.1269,
+      "freqPerSeason": 2227.8,
+      "impact": 2227.8,
+      "normalizedAdj": 0.125687,
+      "factor": 0.1257,
       "viablePool": 32
     },
     {
@@ -1010,8 +1010,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 0.8,
       "impact": 0.8,
-      "normalizedAdj": 376.666667,
-      "factor": 376.6667,
+      "normalizedAdj": 373.333333,
+      "factor": 373.3333,
       "viablePool": 32
     },
     {
@@ -1019,21 +1019,21 @@ const SRM_DATA = {
       "section": "Team Defense",
       "adjustment": 0.1,
       "granularity": "per_yard",
-      "freqPerSeason": 0,
-      "impact": 0,
-      "normalizedAdj": null,
-      "factor": null,
+      "freqPerSeason": 112,
+      "impact": 11.2,
+      "normalizedAdj": 2.5,
+      "factor": 25,
       "viablePool": 32
     },
     {
-      "name": "Blocked Kick Return Yards (Team Def)",
+      "name": "Blocked FG Return Yards (Team Def)",
       "section": "Team Defense",
       "adjustment": 0.1,
       "granularity": "per_yard",
-      "freqPerSeason": 0,
-      "impact": 0,
-      "normalizedAdj": null,
-      "factor": null,
+      "freqPerSeason": 144.2,
+      "impact": 14.4,
+      "normalizedAdj": 1.941075,
+      "factor": 19.4107,
       "viablePool": 32
     },
     {
@@ -1043,8 +1043,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 12,
       "impact": 12,
-      "normalizedAdj": 23.541667,
-      "factor": 23.5417,
+      "normalizedAdj": 23.333333,
+      "factor": 23.3333,
       "viablePool": 32
     },
     {
@@ -1054,8 +1054,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 34.8,
       "impact": 34.8,
-      "normalizedAdj": 8.129496,
-      "factor": 8.1295,
+      "normalizedAdj": 8.057554,
+      "factor": 8.0576,
       "viablePool": 32
     },
     {
@@ -1065,8 +1065,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 34,
       "impact": 34,
-      "normalizedAdj": 8.308824,
-      "factor": 8.3088,
+      "normalizedAdj": 8.235294,
+      "factor": 8.2353,
       "viablePool": 32
     },
     {
@@ -1074,10 +1074,10 @@ const SRM_DATA = {
       "section": "Special Teams D/ST",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 1273.2,
-      "impact": 1273.2,
-      "normalizedAdj": 0.221873,
-      "factor": 0.2219,
+      "freqPerSeason": 1272.8,
+      "impact": 1272.8,
+      "normalizedAdj": 0.219996,
+      "factor": 0.22,
       "viablePool": 32
     },
     {
@@ -1087,8 +1087,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 8527.8,
       "impact": 852.8,
-      "normalizedAdj": 0.033127,
-      "factor": 0.3313,
+      "normalizedAdj": 0.032834,
+      "factor": 0.3283,
       "viablePool": 32
     },
     {
@@ -1096,10 +1096,10 @@ const SRM_DATA = {
       "section": "Special Teams D/ST",
       "adjustment": 0.1,
       "granularity": "per_yard",
-      "freqPerSeason": 21590.2,
+      "freqPerSeason": 21590,
       "impact": 2159,
-      "normalizedAdj": 0.013085,
-      "factor": 0.1308,
+      "normalizedAdj": 0.012969,
+      "factor": 0.1297,
       "viablePool": 32
     },
     {
@@ -1109,8 +1109,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 12,
       "impact": 12,
-      "normalizedAdj": 23.541667,
-      "factor": 23.5417,
+      "normalizedAdj": 23.333333,
+      "factor": 23.3333,
       "viablePool": 32
     },
     {
@@ -1120,8 +1120,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 34.8,
       "impact": 34.8,
-      "normalizedAdj": 8.129496,
-      "factor": 8.1295,
+      "normalizedAdj": 8.057554,
+      "factor": 8.0576,
       "viablePool": 32
     },
     {
@@ -1131,8 +1131,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 34,
       "impact": 34,
-      "normalizedAdj": 8.308824,
-      "factor": 8.3088,
+      "normalizedAdj": 8.235294,
+      "factor": 8.2353,
       "viablePool": 32
     },
     {
@@ -1140,10 +1140,10 @@ const SRM_DATA = {
       "section": "Special Teams Player",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 1273.2,
-      "impact": 1273.2,
-      "normalizedAdj": 0.221873,
-      "factor": 0.2219,
+      "freqPerSeason": 1272.8,
+      "impact": 1272.8,
+      "normalizedAdj": 0.219996,
+      "factor": 0.22,
       "viablePool": 32
     },
     {
@@ -1153,8 +1153,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 8527.8,
       "impact": 852.8,
-      "normalizedAdj": 0.033127,
-      "factor": 0.3313,
+      "normalizedAdj": 0.032834,
+      "factor": 0.3283,
       "viablePool": 32
     },
     {
@@ -1162,10 +1162,10 @@ const SRM_DATA = {
       "section": "Special Teams Player",
       "adjustment": 0.1,
       "granularity": "per_yard",
-      "freqPerSeason": 21590.2,
+      "freqPerSeason": 21590,
       "impact": 2159,
-      "normalizedAdj": 0.013085,
-      "factor": 0.1308,
+      "normalizedAdj": 0.012969,
+      "factor": 0.1297,
       "viablePool": 32
     },
     {
@@ -1175,8 +1175,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 517,
       "impact": 517,
-      "normalizedAdj": 0.546422,
-      "factor": 0.5464,
+      "normalizedAdj": 0.541586,
+      "factor": 0.5416,
       "viablePool": 194
     },
     {
@@ -1186,8 +1186,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 241.8,
       "impact": 241.8,
-      "normalizedAdj": 1.168563,
-      "factor": 1.1686,
+      "normalizedAdj": 1.158221,
+      "factor": 1.1582,
       "viablePool": 136
     },
     {
@@ -1197,8 +1197,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 18,
       "impact": 18,
-      "normalizedAdj": 15.694444,
-      "factor": 15.6944,
+      "normalizedAdj": 15.555556,
+      "factor": 15.5556,
       "viablePool": 415
     },
     {
@@ -1208,8 +1208,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 102.2,
       "impact": 102.2,
-      "normalizedAdj": 2.762836,
-      "factor": 2.7628,
+      "normalizedAdj": 2.738386,
+      "factor": 2.7384,
       "viablePool": 310
     },
     {
@@ -1219,8 +1219,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 1.5,
       "impact": 1.5,
-      "normalizedAdj": 188.333333,
-      "factor": 188.3333,
+      "normalizedAdj": 186.666667,
+      "factor": 186.6667,
       "viablePool": 310
     },
     {
@@ -1230,8 +1230,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 176.5,
       "impact": 176.5,
-      "normalizedAdj": 1.600567,
-      "factor": 1.6006,
+      "normalizedAdj": 1.586402,
+      "factor": 1.5864,
       "viablePool": 461
     },
     {
@@ -1241,8 +1241,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 3,
       "impact": 3,
-      "normalizedAdj": 94.166667,
-      "factor": 94.1667,
+      "normalizedAdj": 93.333333,
+      "factor": 93.3333,
       "viablePool": 461
     },
     {
@@ -1252,8 +1252,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 89,
       "impact": 89,
-      "normalizedAdj": 3.174157,
-      "factor": 3.1742,
+      "normalizedAdj": 3.146067,
+      "factor": 3.1461,
       "viablePool": 90
     },
     {
@@ -1263,8 +1263,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 9.5,
       "impact": 9.5,
-      "normalizedAdj": 29.736842,
-      "factor": 29.7368,
+      "normalizedAdj": 29.473684,
+      "factor": 29.4737,
       "viablePool": 90
     },
     {
@@ -1274,8 +1274,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 377.2,
       "impact": 377.2,
-      "normalizedAdj": 0.74884,
-      "factor": 0.7488,
+      "normalizedAdj": 0.742213,
+      "factor": 0.7422,
       "viablePool": 556
     },
     {
@@ -1285,8 +1285,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 7.2,
       "impact": 7.2,
-      "normalizedAdj": 38.965517,
-      "factor": 38.9655,
+      "normalizedAdj": 38.62069,
+      "factor": 38.6207,
       "viablePool": 556
     },
     {
@@ -1296,8 +1296,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 149.5,
       "impact": 149.5,
-      "normalizedAdj": 1.889632,
-      "factor": 1.8896,
+      "normalizedAdj": 1.87291,
+      "factor": 1.8729,
       "viablePool": 90
     },
     {
@@ -1307,8 +1307,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 114.5,
       "impact": 114.5,
-      "normalizedAdj": 2.467249,
-      "factor": 2.4672,
+      "normalizedAdj": 2.445415,
+      "factor": 2.4454,
       "viablePool": 333
     },
     {
@@ -1318,8 +1318,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 3447,
       "impact": 3447,
-      "normalizedAdj": 0.081955,
-      "factor": 0.082,
+      "normalizedAdj": 0.08123,
+      "factor": 0.0812,
       "viablePool": 123
     },
     {
@@ -1329,8 +1329,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 3923.2,
       "impact": 3923.2,
-      "normalizedAdj": 0.072007,
-      "factor": 0.072,
+      "normalizedAdj": 0.071369,
+      "factor": 0.0714,
       "viablePool": 204
     },
     {
@@ -1340,8 +1340,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1375.2,
       "impact": 1375.2,
-      "normalizedAdj": 0.205417,
-      "factor": 0.2054,
+      "normalizedAdj": 0.203599,
+      "factor": 0.2036,
       "viablePool": 104
     },
     {
@@ -1351,8 +1351,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 6954.5,
       "impact": 6954.5,
-      "normalizedAdj": 0.040621,
-      "factor": 0.0406,
+      "normalizedAdj": 0.040262,
+      "factor": 0.0403,
       "viablePool": 75
     },
     {
@@ -1362,8 +1362,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 55,
       "impact": 55,
-      "normalizedAdj": 5.136364,
-      "factor": 5.1364,
+      "normalizedAdj": 5.090909,
+      "factor": 5.0909,
       "viablePool": 1452
     },
     {
@@ -1373,8 +1373,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1316.2,
       "impact": 1316.2,
-      "normalizedAdj": 0.214625,
-      "factor": 0.2146,
+      "normalizedAdj": 0.212726,
+      "factor": 0.2127,
       "viablePool": 400
     },
     {
@@ -1384,8 +1384,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 8826.5,
       "impact": 882.7,
-      "normalizedAdj": 0.032006,
-      "factor": 0.3201,
+      "normalizedAdj": 0.031723,
+      "factor": 0.3172,
       "viablePool": 400
     },
     {
@@ -1393,10 +1393,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 3053.8,
-      "impact": 3053.8,
-      "normalizedAdj": 0.092509,
-      "factor": 0.0925,
+      "freqPerSeason": 3054,
+      "impact": 3054,
+      "normalizedAdj": 0.091683,
+      "factor": 0.0917,
       "viablePool": 551
     },
     {
@@ -1404,10 +1404,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 32837.2,
-      "impact": 32837.2,
-      "normalizedAdj": 0.008603,
-      "factor": 0.0086,
+      "freqPerSeason": 32840.2,
+      "impact": 32840.2,
+      "normalizedAdj": 0.008526,
+      "factor": 0.0085,
       "viablePool": 1452
     },
     {
@@ -1417,8 +1417,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 1228.8,
       "impact": 1228.8,
-      "normalizedAdj": 0.229908,
-      "factor": 0.2299,
+      "normalizedAdj": 0.227874,
+      "factor": 0.2279,
       "viablePool": 643
     },
     {
@@ -1428,8 +1428,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 37.8,
       "impact": 37.8,
-      "normalizedAdj": 7.483444,
-      "factor": 7.4834,
+      "normalizedAdj": 7.417219,
+      "factor": 7.4172,
       "viablePool": 1452
     },
     {
@@ -1439,8 +1439,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 418.8,
       "impact": 418.8,
-      "normalizedAdj": 0.674627,
-      "factor": 0.6746,
+      "normalizedAdj": 0.668657,
+      "factor": 0.6687,
       "viablePool": 226
     },
     {
@@ -1450,8 +1450,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 5166.2,
       "impact": 516.6,
-      "normalizedAdj": 0.054682,
-      "factor": 0.5468,
+      "normalizedAdj": 0.054198,
+      "factor": 0.542,
       "viablePool": 226
     },
     {
@@ -1461,8 +1461,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 282.5,
       "impact": 282.5,
-      "normalizedAdj": 1,
-      "factor": 1,
+      "normalizedAdj": 0.99115,
+      "factor": 0.9912,
       "viablePool": 415
     },
     {
@@ -1472,8 +1472,8 @@ const SRM_DATA = {
       "granularity": "per_yard",
       "freqPerSeason": 1121.2,
       "impact": 112.1,
-      "normalizedAdj": 0.251951,
-      "factor": 2.5195,
+      "normalizedAdj": 0.249721,
+      "factor": 2.4972,
       "viablePool": 415
     },
     {
@@ -1483,8 +1483,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 427.2,
       "impact": 427.2,
-      "normalizedAdj": 0.661205,
-      "factor": 0.6612,
+      "normalizedAdj": 0.655354,
+      "factor": 0.6554,
       "viablePool": 314
     },
     {
@@ -1494,8 +1494,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 13.2,
       "impact": 13.2,
-      "normalizedAdj": 21.320755,
-      "factor": 21.3208,
+      "normalizedAdj": 21.132075,
+      "factor": 21.1321,
       "viablePool": 1452
     },
     {
@@ -1503,10 +1503,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 13178.2,
-      "impact": 13178.2,
-      "normalizedAdj": 0.021437,
-      "factor": 0.0214,
+      "freqPerSeason": 13183,
+      "impact": 13183,
+      "normalizedAdj": 0.021239,
+      "factor": 0.0212,
       "viablePool": 1452
     },
     {
@@ -1514,10 +1514,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 19659,
-      "impact": 19659,
-      "normalizedAdj": 0.01437,
-      "factor": 0.0144,
+      "freqPerSeason": 19657.2,
+      "impact": 19657.2,
+      "normalizedAdj": 0.014244,
+      "factor": 0.0142,
       "viablePool": 1452
     },
     {
@@ -1525,10 +1525,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "play",
-      "freqPerSeason": 2226.8,
-      "impact": 2226.8,
-      "normalizedAdj": 0.126867,
-      "factor": 0.1269,
+      "freqPerSeason": 2227.8,
+      "impact": 2227.8,
+      "normalizedAdj": 0.125687,
+      "factor": 0.1257,
       "viablePool": 583
     },
     {
@@ -1538,8 +1538,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 283,
       "impact": 283,
-      "normalizedAdj": 0.998233,
-      "factor": 0.9982,
+      "normalizedAdj": 0.989399,
+      "factor": 0.9894,
       "viablePool": 1452
     },
     {
@@ -1549,8 +1549,8 @@ const SRM_DATA = {
       "granularity": "game",
       "freqPerSeason": 145,
       "impact": 145,
-      "normalizedAdj": 1.948276,
-      "factor": 1.9483,
+      "normalizedAdj": 1.931034,
+      "factor": 1.931,
       "viablePool": 400
     },
     {
@@ -1558,10 +1558,10 @@ const SRM_DATA = {
       "section": "IDP",
       "adjustment": 1,
       "granularity": "game",
-      "freqPerSeason": 64.8,
-      "impact": 64.8,
-      "normalizedAdj": 4.362934,
-      "factor": 4.3629,
+      "freqPerSeason": 65,
+      "impact": 65,
+      "normalizedAdj": 4.307692,
+      "factor": 4.3077,
       "viablePool": 583
     },
     {
@@ -1571,8 +1571,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 13.2,
       "impact": 13.2,
-      "normalizedAdj": 21.320755,
-      "factor": 21.3208,
+      "normalizedAdj": 21.132075,
+      "factor": 21.1321,
       "viablePool": 226
     },
     {
@@ -1582,8 +1582,8 @@ const SRM_DATA = {
       "granularity": "play",
       "freqPerSeason": 3.2,
       "impact": 3.2,
-      "normalizedAdj": 86.923077,
-      "factor": 86.9231,
+      "normalizedAdj": 86.153846,
+      "factor": 86.1538,
       "viablePool": 415
     }
   ]

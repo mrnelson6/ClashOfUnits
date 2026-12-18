@@ -40,6 +40,26 @@ def load_data():
 
 
 # ====================================================================
+#  Field goal return yards (parsed from play descriptions)
+# ====================================================================
+FG_RETURN_PATTERNS = {
+    # Uppercase "RECOVERED" means the defense recovered; lowercase "recovered"
+    # is the kicking team getting its own blocked kick back.
+    "blocked": r"BLOCKED.*?RECOVERED by .*? for (-?\d+) yards?\b",
+    "missed": r"No Good.*? at .*? for (-?\d+) yards?\b",
+}
+
+
+def fg_return_yards(p, fg_result):
+    """Total defensive return yards on FGs with the given result."""
+    desc = p.loc[p["field_goal_result"] == fg_result, "desc"].fillna("")
+    # On overturned plays, only the text after "REVERSED" counts
+    desc = desc.str.split("REVERSED").str[-1]
+    yards = desc.str.extract(FG_RETURN_PATTERNS[fg_result], expand=False)
+    return yards.astype(float).sum()
+
+
+# ====================================================================
 #  Weekly-based categories
 # ====================================================================
 def compute_weekly(w, results):
@@ -269,23 +289,10 @@ def compute_pbp(p, results, unavailable):
         p["defensive_two_point_conv"].fillna(0) == 1
     ).sum()
 
-    # Return yards on missed FGs and blocked kicks
-    missed_fg_plays = p[
-        (p["field_goal_attempt"] == 1)
-        & (p["field_goal_result"].isin(["missed"]))
-    ]
-    results["Missed FG Return Yards (Team Def)"] = (
-        missed_fg_plays["return_yards"].fillna(0).sum()
-    )
-
-    blocked_plays = p[
-        (p["field_goal_result"] == "blocked")
-        | (p["extra_point_result"] == "blocked")
-        | (p.get("punt_blocked", pd.Series(dtype=float)) == 1)
-    ]
-    results["Blocked Kick Return Yards (Team Def)"] = (
-        blocked_plays["return_yards"].fillna(0).sum()
-    )
+    # Return yards on missed and blocked FGs (FGs only, not punts or PATs).
+    # nflverse records return_yards as 0 on these plays, so parse the text.
+    results["Missed FG Return Yards (Team Def)"] = fg_return_yards(p, "missed")
+    results["Blocked FG Return Yards (Team Def)"] = fg_return_yards(p, "blocked")
 
     # --- 3 and Out ---
     # Drives ending in punt with <= 3 offensive plays
